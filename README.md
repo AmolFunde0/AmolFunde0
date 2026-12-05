@@ -172,7 +172,7 @@
 
 ## 📊 GitHub Activity
 
-View my latest contributions, repositories, and activity directly on [my GitHub profile](https://github.com/AmolFunde0?tab=overview) and [contribution history](https://github.com/AmolFunde0?tab=overview&from=2026-12-01&to=2026-12-31).
+View my latest contributions, repositories, and activity directly on [my GitHub profile](https://github.com/AmolFunde0?tab=overview) and [contribution history](https://github.com/AmolFunde0?tab=overview).
 
 > GitHub activity is linked rather than embedded through third-party statistics cards, which can fail when external services are unavailable or rate-limited.
 
