@@ -1,6 +1,9 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Amol+Funde;Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+REST+APIs;Building+Scalable+Backend+Systems" alt="Typing SVG" />
-</h1>
+<h1 align="center">Hey 👋, I’m Amol Funde</h1>
+
+<h3 align="center">Java Backend Developer</h3>
+
+<p align="center"><strong>Spring Boot | Microservices | REST APIs</strong></p>
+<p align="center">Building Scalable Backend Systems</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AmolFunde0&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
