@@ -44,7 +44,7 @@
 
 ### 💻 Programming Languages
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![J2EE](https://img.shields.io/badge/J2EE-%23007396.svg?style=for-the-badge&logo=java&logoColor=white)
+![J2EE](https://img.shields.io/badge/J2EE-%23007396.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-%2300758F.svg?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 
 ### 🧰 Frameworks & Libraries
@@ -57,7 +57,7 @@
 ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 
 ### 🔗 Microservices & APIs
-![Microservices](https://img.shields.io/badge/Microservices-%23FF6F00.svg?style=for-the-badge&logo=microgenetics&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-%23FF6F00.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-%2302569B.svg?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Eureka](https://img.shields.io/badge/Eureka-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![API Gateway](https://img.shields.io/badge/API_Gateway-%23FF4F00.svg?style=for-the-badge&logo=amazonapigateway&logoColor=white)
@@ -78,7 +78,7 @@
 
 ### 🧪 Testing
 ![JUnit](https://img.shields.io/badge/JUnit-%2325A162.svg?style=for-the-badge&logo=junit5&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-%23FF6C37.svg?style=for-the-badge&logo=testing-library&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-%23FF6C37.svg?style=for-the-badge&logo=testinglibrary&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
 
 ### 🛠️ DevOps & Tools
@@ -100,8 +100,8 @@
 
 ### 🧠 Core Concepts
 ![DSA](https://img.shields.io/badge/DSA-%23150458.svg?style=for-the-badge&logo=thealgorithms&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-%23007396.svg?style=for-the-badge&logo=java&logoColor=white)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-%23000000.svg?style=for-the-badge&logo=blueprint&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-%23007396.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-%23000000.svg?style=for-the-badge&logo=googledocs&logoColor=white)
 ![Multithreading](https://img.shields.io/badge/Multithreading-%23FF6F00.svg?style=for-the-badge&logo=processwire&logoColor=white)
 ![SDLC](https://img.shields.io/badge/SDLC-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
@@ -112,7 +112,7 @@
 ## 🚀 Projects
 
 ### 🏥 [Hospital Management System (AI Integrated)](https://github.com/AmolFunde0/Hospital-Management-System)
-`Core Java` `Angular` `Spring Boot` `PostgreSQL` `Ollama (LlaMA3)`
+`Core Java` `Angular` `Spring Boot` `PostgreSQL` `Ollama (Llama 3)`
 
 [![View Source Code](https://img.shields.io/badge/View_Source_Code-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmolFunde0/Hospital-Management-System)
 
@@ -170,45 +170,24 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmolFunde0&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmolFunde0&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="180"/>
-</p>
+View my latest contributions, repositories, and activity directly on [my GitHub profile](https://github.com/AmolFunde0?tab=overview) and [contribution history](https://github.com/AmolFunde0?tab=overview).
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmolFunde0&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AmolFunde0&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AmolFunde0/AmolFunde0/output/github-snake.svg" alt="Snake animation" />
-</p>
+> GitHub activity is linked rather than embedded through third-party statistics cards, which can fail when external services are unavailable or rate-limited.
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amol-funde-/" target="_blank">
+  <a href="https://www.linkedin.com/in/amol-funde-/">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/AmolFunde0" target="_blank">
+  <a href="https://github.com/AmolFunde0">
     <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="mailto:amolfunde01@gmail.com" target="_blank">
+  <a href="mailto:amolfunde01@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
